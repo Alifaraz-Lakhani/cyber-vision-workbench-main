@@ -1,0 +1,4 @@
+{
+  "accuracy": 0.9223,
+  "raw_text": "Test Accuracy: 0.9223\n\nClassification Report:\n                        precision    recall  f1-score   support\n\n                Benign     0.8476    0.7039    0.7694     32387\n                   Bot     0.9996    0.9997    0.9997     32386\n            BruteForce     0.8791    0.9584    0.9172     32387\n                  DDoS     0.9989    1.0000    0.9994     32387\nDDoS attacks-LOIC-HTTP     0.9997    0.9989    0.9993     32387\n                   DoS     0.9291    0.8462    0.8858     32387\n         Infilteration     0.7633    0.8780    0.8168     32387\n        SSH-Bruteforce     0.9999    0.9999    0.9999     32387\n\n              accuracy                         0.9223    259095\n             macro avg     0.9247    0.9223    0.9234    259095\n          weighted avg     0.9239    0.9223    0.9221    259095\n"
+}
